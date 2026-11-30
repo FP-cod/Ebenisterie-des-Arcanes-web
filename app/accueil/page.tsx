@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import Footer from '@/components/Footer';
 
 export default function AccueilPage() {
   return (
@@ -38,7 +39,7 @@ export default function AccueilPage() {
       <section className="max-w-2xl mx-auto py-16 px-6 border-t border-[var(--border)] text-center">
         <h2 className="font-serif text-xl tracking-widest uppercase text-[var(--muted)] mb-8">Où on va</h2>
         <p className="text-[var(--muted)] leading-relaxed text-lg">
-          Vers un atelier où chaque geste compte. Vers des clients qui comprennent pourquoi une porte a trois branches. Vers la luxe discret — celui qu'on ne photographie pas, qu'on ne poste pas, qu'on transmet.
+          Vers un atelier où chaque geste compte. Vers des clients qui comprennent pourquoi une porte a trois branches. Vers le luxe discret — celui qu'on ne photographie pas, qu'on ne poste pas, qu'on transmet.
         </p>
       </section>
 
@@ -51,11 +52,7 @@ export default function AccueilPage() {
         </Link>
       </section>
 
-      <footer className="border-t border-[var(--border)] py-8 px-6 text-center">
-        <p className="text-xs text-[var(--muted)] tracking-widest uppercase">
-          L'Ébénisterie des Arcanes
-        </p>
-      </footer>
+      <Footer />
     </main>
   );
 }

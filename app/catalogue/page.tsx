@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import Footer from '@/components/Footer';
 
 const gammes = [
   { nom: 'Obsidienne', slug: 'obsidienne', desc: 'Le lieu dédié. Verre volcanique noir, structure assumée.' },
@@ -28,6 +29,7 @@ export default function CataloguePage() {
           </Link>
         ))}
       </section>
+      <Footer />
     </main>
   );
 }
