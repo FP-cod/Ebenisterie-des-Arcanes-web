@@ -1,50 +1,104 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import Footer from '@/components/Footer';
 
-const essences = [
-  { id: 'noyer', nom: 'Noyer', couleur: '#5c4033' },
-  { id: 'chene', nom: 'Chêne', couleur: '#c4a574' },
-  { id: 'frene', nom: 'Frêne', couleur: '#e8dcc8' },
-  { id: 'ebene', nom: 'Ébène', couleur: '#1a1a1a' },
-  { id: 'merisier', nom: 'Merisier', couleur: '#a0522d' },
-];
+interface Essence {
+  id: string;
+  nom: string;
+  couleur: string;
+  description: string;
+  disponible: boolean;
+  defaut?: boolean;
+}
 
-const textures = [
-  { id: 'mat', nom: 'Mat', description: 'Surface douce, sans reflet' },
-  { id: 'satine', nom: 'Satiné', description: 'Léger lustre, toucher soyeux' },
-  { id: 'huile', nom: 'À l'huile', description: 'Grain visible, chaleur naturelle' },
-  { id: 'cire', nom: 'À la cire', description: 'Doux, légèrement brillant' },
-];
+interface Texture {
+  id: string;
+  nom: string;
+  description: string;
+  disponible: boolean;
+  defaut?: boolean;
+}
 
-const textiles = [
-  { id: 'velours-vert', nom: 'Velours vert', couleur: '#2d4a3e' },
-  { id: 'lin-beige', nom: 'Lin beige', couleur: '#d4c4a8' },
-  { id: 'cuir-noir', nom: 'Cuir noir', couleur: '#1a1a1a' },
-  { id: 'laine-grise', nom: 'Laine grise', couleur: '#8a8a8a' },
-  { id: 'soie-bordeaux', nom: 'Soie bordeaux', couleur: '#6b2d3c' },
-];
+interface Textile {
+  id: string;
+  nom: string;
+  couleur: string;
+  description: string;
+  disponible: boolean;
+  defaut?: boolean;
+}
 
-const cuirs = [
-  { id: 'cuir-cognac', nom: 'Cuir cognac', couleur: '#8b5a2b' },
-  { id: 'cuir-noir', nom: 'Cuir noir', couleur: '#1a1a1a' },
-  { id: 'cuir-olive', nom: 'Cuir olive', couleur: '#556b2f' },
-  { id: 'cuir-ecarlate', nom: 'Cuir écarlate', couleur: '#9b2335' },
-];
+interface Cuir {
+  id: string;
+  nom: string;
+  couleur: string;
+  description: string;
+  disponible: boolean;
+  defaut?: boolean;
+}
+
+interface Materiaux {
+  essences: Essence[];
+  textures: Texture[];
+  textiles: Textile[];
+  cuirs: Cuir[];
+}
+
+const MATERIAUX_URL = 'https://raw.githubusercontent.com/FP-cod/Design-ebeniste/main/parametres/materiaux.json';
 
 export default function ConfigurateurPage() {
-  const [essence, setEssence] = useState(essences[0]);
-  const [texture, setTexture] = useState(textures[0]);
-  const [textile, setTextile] = useState(textiles[0]);
-  const [cuir, setCuir] = useState(cuirs[0]);
+  const [materiaux, setMateriaux] = useState<Materiaux | null>(null);
+  const [chargement, setChargement] = useState(true);
+  const [erreur, setErreur] = useState<string | null>(null);
+
+  const [essence, setEssence] = useState<Essence | null>(null);
+  const [texture, setTexture] = useState<Texture | null>(null);
+  const [textile, setTextile] = useState<Textile | null>(null);
+  const [cuir, setCuir] = useState<Cuir | null>(null);
   const [etape, setEtape] = useState(0);
 
+  useEffect(() => {
+    fetch(MATERIAUX_URL)
+      .then((res) => {
+        if (!res.ok) throw new Error('Impossible de charger les matériaux.');
+        return res.json();
+      })
+      .then((data: Materiaux) => {
+        setMateriaux(data);
+        setEssence(data.essences.find((e) => e.defaut) || data.essences[0]);
+        setTexture(data.textures.find((t) => t.defaut) || data.textures[0]);
+        setTextile(data.textiles.find((t) => t.defaut) || data.textiles[0]);
+        setCuir(data.cuirs.find((c) => c.defaut) || data.cuirs[0]);
+        setChargement(false);
+      })
+      .catch((err) => {
+        setErreur(err.message);
+        setChargement(false);
+      });
+  }, []);
+
+  if (chargement) {
+    return (
+      <main className="min-h-screen bg-[var(--bg)] text-[var(--text)] flex items-center justify-center">
+        <p className="text-[var(--muted)] tracking-widest uppercase text-sm">Chargement des matériaux…</p>
+      </main>
+    );
+  }
+
+  if (erreur || !materiaux || !essence || !texture || !textile || !cuir) {
+    return (
+      <main className="min-h-screen bg-[var(--bg)] text-[var(--text)] flex items-center justify-center">
+        <p className="text-[var(--muted)]">{erreur || 'Données indisponibles.'}</p>
+      </main>
+    );
+  }
+
   const etapes = [
-    { titre: 'Essence de bois', items: essences, selection: essence, set: setEssence, type: 'couleur' },
-    { titre: 'Finition', items: textures, selection: texture, set: setTexture, type: 'texture' },
-    { titre: 'Textile', items: textiles, selection: textile, set: setTextile, type: 'couleur' },
-    { titre: 'Cuir', items: cuirs, selection: cuir, set: setCuir, type: 'couleur' },
+    { titre: 'Essence de bois', items: materiaux.essences, selection: essence, set: setEssence },
+    { titre: 'Finition', items: materiaux.textures, selection: texture, set: setTexture },
+    { titre: 'Textile', items: materiaux.textiles, selection: textile, set: setTextile },
+    { titre: 'Cuir', items: materiaux.cuirs, selection: cuir, set: setCuir },
   ];
 
   const etapeActuelle = etapes[etape];
