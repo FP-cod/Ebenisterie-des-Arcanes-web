@@ -26,12 +26,12 @@ export default function VerificationPage() {
           >
             J'ai 18 ans ou plus
           </Link>
-          <a
-            href="https://www.google.com"
+          <Link
+            href="/adieu"
             className="px-10 py-4 border border-[var(--border)] text-[var(--muted)] uppercase tracking-[0.3em] text-sm transition-all duration-500 hover:border-[var(--muted)] hover:text-[var(--text)]"
           >
             Quitter
-          </a>
+          </Link>
         </div>
       </div>
     </main>
