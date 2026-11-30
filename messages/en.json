@@ -1,0 +1,84 @@
+{
+  "common": {
+    "siteName": "The Cabinet of Arcanes",
+    "tagline": "Secret furniture. Discreet craftsmanship. The art of what hides.",
+    "enter": "Enter",
+    "enterInvite": "Enter if you know why you're here",
+    "verifyAge": "Age verification",
+    "iAm18": "I am eighteen or older",
+    "leave": "Leave",
+    "leaveMessage": "This door closes.",
+    "discoverRanges": "Discover the ranges",
+    "catalog": "Catalog",
+    "contact": "Contact",
+    "legal": "Legal notice",
+    "cgv": "Terms of sale",
+    "privacy": "Privacy",
+    "login": "Sign in",
+    "signup": "Create an account",
+    "continueWithGoogle": "Continue with Google"
+  },
+  "home": {
+    "spirit": "The spirit",
+    "spiritText": "The Cabinet of Arcanes creates secret furniture: pieces where discretion is not an option, it is the heart of the craft. Every piece hides a function, every gesture stays invisible.",
+    "whatWeSell": "What we sell",
+    "whatWeSellText": "Erotic and transformable furniture, designed for intimacies that want to stay secret. Six ranges, from the playroom bench to the vibrating pouf in the living room.",
+    "whereWeGo": "Where we're going",
+    "whereWeGoText": "To become the French reference in high-end secret furniture, with assumed artisanal craftsmanship and total discretion toward our clients."
+  },
+  "ranges": {
+    "obsidienne": {
+      "slogan": "The dedicated space.",
+      "text": "Banc Feuille or Neo-Gothic — the wood takes responsibility, the structure is visible, the gesture is clean."
+    },
+    "opale": {
+      "slogan": "The furniture that doesn't look like one.",
+      "text": "Sofa, bench, vibrating pouf: the living room keeps its mystery until the chosen moment."
+    },
+    "onyx": {
+      "slogan": "By day, nothing. By night, everything.",
+      "text": "Foldable, light, stored under the bed."
+    },
+    "magnetite": {
+      "slogan": "The leather that follows the wood.",
+      "text": "Ties, collars, handcuffs, harnesses — designed for the ranges, in the same tones."
+    },
+    "emeraude": {
+      "slogan": "Nothing is constrained here. You settle in.",
+      "text": "Soft seats, molded curves, well-being without detour."
+    },
+    "ecrin": {
+      "slogan": "Every range has its place.",
+      "text": "Cabinets, racks, chests — storage that showcases."
+    }
+  },
+  "footer": {
+    "discretion": "Every order, every exchange, every measurement stays confidential. We do not photograph, we do not publish, we do not transmit. Your space is ours to protect.",
+    "contactOnRequest": "Contact by appointment",
+    "workshopAddress": "Workshop address: to be completed"
+  },
+  "configurator": {
+    "title": "Configurator",
+    "stepWood": "Wood species",
+    "stepFinish": "Finish",
+    "stepTextile": "Textile",
+    "stepLeather": "Leather",
+    "loading": "Loading materials...",
+    "error": "Unable to load materials.",
+    "customLink": "Switch to custom"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "clients": "Clients",
+    "orders": "Orders",
+    "payments": "Payments",
+    "tickets": "Tickets"
+  },
+  "account": {
+    "title": "My account",
+    "orders": "My orders",
+    "conversations": "My conversations",
+    "payments": "My payments",
+    "invoices": "My invoices"
+  }
+}

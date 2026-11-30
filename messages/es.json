@@ -1,0 +1,84 @@
+{
+  "common": {
+    "siteName": "El Gabinete de los Arcanos",
+    "tagline": "Muebles secretos. Artesanía discreta. El arte de lo que se oculta.",
+    "enter": "Entrar",
+    "enterInvite": "Entre si sabes por qué estás aquí",
+    "verifyAge": "Verificación de edad",
+    "iAm18": "Tengo dieciocho años o más",
+    "leave": "Salir",
+    "leaveMessage": "Esta puerta se cierra.",
+    "discoverRanges": "Descubrir las gamas",
+    "catalog": "Catálogo",
+    "contact": "Contacto",
+    "legal": "Aviso legal",
+    "cgv": "Condiciones de venta",
+    "privacy": "Privacidad",
+    "login": "Iniciar sesión",
+    "signup": "Crear una cuenta",
+    "continueWithGoogle": "Continuar con Google"
+  },
+  "home": {
+    "spirit": "El espíritu",
+    "spiritText": "El Gabinete de los Arcanos crea muebles secretos: piezas donde la discreción no es una opción, es el corazón del oficio. Cada mueble oculta una función, cada gesto permanece invisible.",
+    "whatWeSell": "Lo que vendemos",
+    "whatWeSellText": "Muebles eróticos y transformables, diseñados para intimidades que quieren permanecer en secreto. Seis gamas, desde el banco de la sala de juegos hasta el puf vibrante del salón.",
+    "whereWeGo": "Hacia dónde vamos",
+    "whereWeGoText": "Convertirnos en la referencia francesa del mueble secreto de alta gama, con un saber hacer artesanal asumido y una discreción total hacia nuestros clientes."
+  },
+  "ranges": {
+    "obsidienne": {
+      "slogan": "El espacio dedicado.",
+      "text": "Banc Feuille o Neogótico — la madera asume, la estructura se ve, el gesto es limpio."
+    },
+    "opale": {
+      "slogan": "El mueble que no parece uno.",
+      "text": "Sofá, banco, puf vibrante: la sala de estar guarda su misterio hasta el momento elegido."
+    },
+    "onyx": {
+      "slogan": "De día, nada. De noche, todo.",
+      "text": "Plegable, ligero, guardado bajo la cama."
+    },
+    "magnetite": {
+      "slogan": "El cuero que sigue a la madera.",
+      "text": "Lazos, collares, esposas, arneses — diseñados para las gamas, en los mismos tonos."
+    },
+    "emeraude": {
+      "slogan": "Aquí no se constriñe nada. Uno se acomoda.",
+      "text": "Asientos suaves, curvas moldeadas, bienestar sin rodeos."
+    },
+    "ecrin": {
+      "slogan": "Cada gama tiene su lugar.",
+      "text": "Armarios, estanterías, cofres — el almacenamiento que destaca."
+    }
+  },
+  "footer": {
+    "discretion": "Cada pedido, cada intercambio, cada medida permanece confidencial. No fotografiamos, no publicamos, no transmitimos. Tu espacio es el nuestro para proteger.",
+    "contactOnRequest": "Contacto previa cita",
+    "workshopAddress": "Dirección del taller: por completar"
+  },
+  "configurator": {
+    "title": "Configurador",
+    "stepWood": "Especie de madera",
+    "stepFinish": "Acabado",
+    "stepTextile": "Textil",
+    "stepLeather": "Cuero",
+    "loading": "Cargando materiales...",
+    "error": "No se pueden cargar los materiales.",
+    "customLink": "Pasar a medida"
+  },
+  "admin": {
+    "dashboard": "Panel de control",
+    "clients": "Clientes",
+    "orders": "Pedidos",
+    "payments": "Pagos",
+    "tickets": "Tickets"
+  },
+  "account": {
+    "title": "Mi cuenta",
+    "orders": "Mis pedidos",
+    "conversations": "Mis conversaciones",
+    "payments": "Mis pagos",
+    "invoices": "Mis facturas"
+  }
+}

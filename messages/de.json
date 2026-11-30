@@ -1,0 +1,84 @@
+{
+  "common": {
+    "siteName": "Das Kabinett der Arkana",
+    "tagline": "Geheimnisvolle Möbel. Diskretes Handwerk. Die Kunst des Verborgenen.",
+    "enter": "Eintreten",
+    "enterInvite": "Tritt ein, wenn du weißt, warum du hier bist",
+    "verifyAge": "Altersverifikation",
+    "iAm18": "Ich bin achtzehn oder älter",
+    "leave": "Verlassen",
+    "leaveMessage": "Diese Tür schließt sich.",
+    "discoverRanges": "Die Kollektionen entdecken",
+    "catalog": "Katalog",
+    "contact": "Kontakt",
+    "legal": "Impressum",
+    "cgv": "Verkaufsbedingungen",
+    "privacy": "Datenschutz",
+    "login": "Anmelden",
+    "signup": "Konto erstellen",
+    "continueWithGoogle": "Mit Google fortfahren"
+  },
+  "home": {
+    "spirit": "Der Geist",
+    "spiritText": "Das Kabinett der Arkana schafft geheime Möbel: Stücke, bei denen Diskretion keine Option ist, sondern das Herz des Handwerks. Jedes Möbelstück verbirgt eine Funktion, jede Geste bleibt unsichtbar.",
+    "whatWeSell": "Was wir verkaufen",
+    "whatWeSellText": "Erotische und verwandelbare Möbel, entworfen für Intimitäten, die geheim bleiben wollen. Sechs Kollektionen, von der Bank des Spielzimmers bis zum vibrierenden Pouf im Wohnzimmer.",
+    "whereWeGo": "Wohin wir gehen",
+    "whereWeGoText": "Zur französischen Referenz für hochwertige geheime Möbel werden, mit angenommenem handwerklichem Können und völliger Diskretion gegenüber unseren Kunden."
+  },
+  "ranges": {
+    "obsidienne": {
+      "slogan": "Der gewidmete Raum.",
+      "text": "Banc Feuille oder Neugotisch — das Holz übernimmt Verantwortung, die Struktur ist sichtbar, die Geste ist klar."
+    },
+    "opale": {
+      "slogan": "Das Möbel, das keins zu sein scheint.",
+      "text": "Sofa, Bank, vibrierender Pouf: das Wohnzimmer bewahrt sein Geheimnis bis zum gewählten Moment."
+    },
+    "onyx": {
+      "slogan": "Tagsüber nichts. Nachts alles.",
+      "text": "Klappbar, leicht, unter dem Bett verstaut."
+    },
+    "magnetite": {
+      "slogan": "Das Leder, das dem Holz folgt.",
+      "text": "Fesseln, Halsbänder, Handschellen, Gurte — entworfen für die Kollektionen, in denselben Tönen."
+    },
+    "emeraude": {
+      "slogan": "Hier wird nichts erzwungen. Man lässt sich nieder.",
+      "text": "Weiche Sitzflächen, geformte Kurven, Wohlbefinden ohne Umwege."
+    },
+    "ecrin": {
+      "slogan": "Jede Kollektion hat ihren Platz.",
+      "text": "Schränke, Regale, Truhen — die Aufbewahrung, die zur Geltung bringt."
+    }
+  },
+  "footer": {
+    "discretion": "Jede Bestellung, jeder Austausch, jede Maßfnahme bleibt vertraulich. Wir fotografieren nicht, veröffentlichen nicht, übermitteln nicht. Dein Raum ist unserer zu schützen.",
+    "contactOnRequest": "Kontakt auf Terminvereinbarung",
+    "workshopAddress": "Adresse der Werkstatt: ausstehend"
+  },
+  "configurator": {
+    "title": "Konfigurator",
+    "stepWood": "Holzart",
+    "stepFinish": "Oberfläche",
+    "stepTextile": "Textil",
+    "stepLeather": "Leder",
+    "loading": "Materialien werden geladen...",
+    "error": "Materialien können nicht geladen werden.",
+    "customLink": "Zum Maßfertigen wechseln"
+  },
+  "admin": {
+    "dashboard": "Dashboard",
+    "clients": "Kunden",
+    "orders": "Bestellungen",
+    "payments": "Zahlungen",
+    "tickets": "Tickets"
+  },
+  "account": {
+    "title": "Mein Konto",
+    "orders": "Meine Bestellungen",
+    "conversations": "Meine Unterhaltungen",
+    "payments": "Meine Zahlungen",
+    "invoices": "Meine Rechnungen"
+  }
+}

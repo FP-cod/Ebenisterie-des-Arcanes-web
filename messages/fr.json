@@ -1,0 +1,84 @@
+{
+  "common": {
+    "siteName": "L'Ébénisterie des Arcanes",
+    "tagline": "Meubles à secret. Savoir-faire discret. L'art de ce qui se cache.",
+    "enter": "Entrer",
+    "enterInvite": "Entrez si vous savez pourquoi vous êtes là",
+    "verifyAge": "Vérification d'âge",
+    "iAm18": "J'ai dix-huit ans ou plus",
+    "leave": "Quitter",
+    "leaveMessage": "Cette porte se referme.",
+    "discoverRanges": "Découvrir les gammes",
+    "catalog": "Catalogue",
+    "contact": "Contact",
+    "legal": "Mentions légales",
+    "cgv": "CGV",
+    "privacy": "Confidentialité",
+    "login": "Connexion",
+    "signup": "Créer un compte",
+    "continueWithGoogle": "Continuer avec Google"
+  },
+  "home": {
+    "spirit": "L'esprit",
+    "spiritText": "L'Ébénisterie des Arcanes crée des meubles à secret : des pièces où la discrétion n'est pas une option, c'est le cœur du métier. Chaque meuble cache une fonction, chaque geste reste invisible.",
+    "whatWeSell": "Ce qu'on vend",
+    "whatWeSellText": "Du mobilier érotique et transformable, conçu pour les intimités qui veulent rester secrètes. Six gammes, du banc de salle de jeux au pouf vibrant du salon.",
+    "whereWeGo": "Où on va",
+    "whereWeGoText": "Devenir la référence française du meuble à secret haut de gamme, avec un savoir-faire artisanal assumé et une discrétion totale envers nos clients."
+  },
+  "ranges": {
+    "obsidienne": {
+      "slogan": "Le lieu dédié.",
+      "text": "Banc Feuille ou Néogothique — le bois assume, la structure se voit, le geste est net."
+    },
+    "opale": {
+      "slogan": "Le meuble qui n'en a pas l'air.",
+      "text": "Canapé, banquette, pouf vibrant : la pièce de vie garde son mystère jusqu'au moment choisi."
+    },
+    "onyx": {
+      "slogan": "Le jour, rien. Le soir, tout.",
+      "text": "Pliable, léger, rangé sous le lit."
+    },
+    "magnetite": {
+      "slogan": "Le cuir qui suit le bois.",
+      "text": "Liens, colliers, menottes, harnais — dessinés pour les gammes, dans les mêmes tons."
+    },
+    "emeraude": {
+      "slogan": "On n'y contraint rien. On s'y installe.",
+      "text": "Assises douces, courbes moulées, bien-être sans détour."
+    },
+    "ecrin": {
+      "slogan": "Chaque gamme a sa place.",
+      "text": "Armoires, râtelier, coffres — le rangement qui met en valeur."
+    }
+  },
+  "footer": {
+    "discretion": "Chaque commande, chaque échange, chaque mesure reste confidentiel. Nous ne photographions pas, nous ne publions pas, nous ne transmettons pas. Votre espace est le nôtre à protéger.",
+    "contactOnRequest": "Contact sur rendez-vous",
+    "workshopAddress": "Adresse de l'atelier : à compléter"
+  },
+  "configurator": {
+    "title": "Configurateur",
+    "stepWood": "Essence de bois",
+    "stepFinish": "Finition",
+    "stepTextile": "Textile",
+    "stepLeather": "Cuir",
+    "loading": "Chargement des matériaux...",
+    "error": "Impossible de charger les matériaux.",
+    "customLink": "Passer au sur-mesure"
+  },
+  "admin": {
+    "dashboard": "Tableau de bord",
+    "clients": "Clients",
+    "orders": "Commandes",
+    "payments": "Paiements",
+    "tickets": "Tickets"
+  },
+  "account": {
+    "title": "Mon compte",
+    "orders": "Mes commandes",
+    "conversations": "Mes conversations",
+    "payments": "Mes paiements",
+    "invoices": "Mes factures"
+  }
+}

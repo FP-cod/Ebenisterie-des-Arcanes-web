@@ -1,21 +1,12 @@
-import { NextResponse } from 'next/server';
-import type { NextRequest } from 'next/server';
+import createMiddleware from 'next-intl/middleware';
+import { locales, defaultLocale } from './i18n/config';
 
-export function middleware(request: NextRequest) {
-  const { pathname } = request.nextUrl;
-
-  // Route admin discrète
-  if (pathname.startsWith('/accès-privé')) {
-    const token = request.cookies.get('admin-token')?.value;
-    if (!token) {
-      const loginUrl = new URL('/accès-privé/connexion', request.url);
-      return NextResponse.redirect(loginUrl);
-    }
-  }
-
-  return NextResponse.next();
-}
+export default createMiddleware({
+  locales,
+  defaultLocale,
+  localePrefix: 'as-needed'
+});
 
 export const config = {
-  matcher: ['/accès-privé/:path*'],
+  matcher: ['/((?!api|_next|.*\\..*).*)']
 };

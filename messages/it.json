@@ -1,0 +1,84 @@
+{
+  "common": {
+    "siteName": "Il Gabinetto degli Arcani",
+    "tagline": "Mobili segreti. Artigianato discreto. L'arte di ciò che si nasconde.",
+    "enter": "Entra",
+    "enterInvite": "Entra se sai perché sei qui",
+    "verifyAge": "Verifica dell'ètà",
+    "iAm18": "Ho diciotto anni o più",
+    "leave": "Esci",
+    "leaveMessage": "Questa porta si chiude.",
+    "discoverRanges": "Scopri le gamme",
+    "catalog": "Catalogo",
+    "contact": "Contatto",
+    "legal": "Note legali",
+    "cgv": "Condizioni di vendita",
+    "privacy": "Privacy",
+    "login": "Accedi",
+    "signup": "Crea un account",
+    "continueWithGoogle": "Continua con Google"
+  },
+  "home": {
+    "spirit": "Lo spirito",
+    "spiritText": "Il Gabinetto degli Arcani crea mobili segreti: pezzi in cui la discrezione non è un'opzione, è il cuore del mestiere. Ogni mobile nasconde una funzione, ogni gesto resta invisibile.",
+    "whatWeSell": "Ciò che vendiamo",
+    "whatWeSellText": "Mobili erotici e trasformabili, progettati per intimità che vogliono restare segrete. Sei gamme, dalla panca della sala giochi al pouf vibrante del salotto.",
+    "whereWeGo": "Dove andiamo",
+    "whereWeGoText": "Diventare il riferimento francese del mobile segreto di alta gamma, con un savoir-faire artigianale assunto e una discrezione totale verso i nostri clienti."
+  },
+  "ranges": {
+    "obsidienne": {
+      "slogan": "Lo spazio dedicato.",
+      "text": "Banc Feuille o Neogotico — il legno assume, la struttura si vede, il gesto è netto."
+    },
+    "opale": {
+      "slogan": "Il mobile che non sembra uno.",
+      "text": "Divano, panca, pouf vibrante: il salotto conserva il suo mistero fino al momento scelto."
+    },
+    "onyx": {
+      "slogan": "Di giorno, niente. Di notte, tutto.",
+      "text": "Pieghevole, leggero, riposto sotto il letto."
+    },
+    "magnetite": {
+      "slogan": "La pelle che segue il legno.",
+      "text": "Lacci, collari, manette, imbracature — disegnati per le gamme, negli stessi toni."
+    },
+    "emeraude": {
+      "slogan": "Qui non si costringe nulla. Ci si sistema.",
+      "text": "Sedute morbide, curve sagomate, benessere senza giri di parole."
+    },
+    "ecrin": {
+      "slogan": "Ogni gamma ha il suo posto.",
+      "text": "Armadi, rastrelliere, bauli — l'organizzazione che valorizza."
+    }
+  },
+  "footer": {
+    "discretion": "Ogni ordine, ogni scambio, ogni misura resta confidenziale. Non fotografiamo, non pubblichiamo, non trasmettiamo. Il tuo spazio è il nostro da proteggere.",
+    "contactOnRequest": "Contatto su appuntamento",
+    "workshopAddress": "Indirizzo del laboratorio: da completare"
+  },
+  "configurator": {
+    "title": "Configuratore",
+    "stepWood": "Essenza del legno",
+    "stepFinish": "Finitura",
+    "stepTextile": "Tessuto",
+    "stepLeather": "Pelle",
+    "loading": "Caricamento materiali...",
+    "error": "Impossibile caricare i materiali.",
+    "customLink": "Passa al su misura"
+  },
+  "admin": {
+    "dashboard": "Cruscotto",
+    "clients": "Clienti",
+    "orders": "Ordini",
+    "payments": "Pagamenti",
+    "tickets": "Ticket"
+  },
+  "account": {
+    "title": "Il mio account",
+    "orders": "I miei ordini",
+    "conversations": "Le mie conversazioni",
+    "payments": "I miei pagamenti",
+    "invoices": "Le mie fatture"
+  }
+}
