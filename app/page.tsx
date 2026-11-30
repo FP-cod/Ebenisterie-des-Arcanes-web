@@ -1,21 +1,36 @@
-export default function Home() {
+import Link from 'next/link';
+import Image from 'next/image';
+
+export default function HomePage() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
-      <img
-        src="/logo.jpg"
-        alt="L'Ébénisterie des Arcanes"
-        className="w-48 h-48 mb-12 object-contain"
-      />
-      <p className="text-arcanes-brass tracking-[0.3em] text-xs uppercase mb-8">
-        L’Ébénisterie des Arcanes
-      </p>
-      <h1 className="text-5xl md:text-7xl font-serif text-neutral-50 leading-tight max-w-4xl">
-        Ce qui se cache<br />
-        <span className="text-arcanes-brass">mérite d’être trouvé</span>
-      </h1>
-      <p className="mt-12 text-arcanes-muted max-w-md text-lg leading-relaxed">
-        Meubles à secret. Mécanismes discrets. Un savoir-faire réservé à ceux qui savent.
-      </p>
+    <main className="min-h-screen bg-[var(--bg)] text-[var(--text)] flex flex-col items-center justify-center relative overflow-hidden">
+      <div className="absolute inset-0 opacity-30">
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[var(--bg)] to-[var(--bg)]" />
+      </div>
+      <div className="relative z-10 flex flex-col items-center text-center px-6">
+        <Image
+          src="/logo.jpg"
+          alt="L'Ébénisterie des Arcanes"
+          width={160}
+          height={160}
+          className="mb-12"
+        />
+        <p className="font-serif text-lg text-[var(--muted)] tracking-wide mb-16 max-w-md">
+          Entrez si vous savez pourquoi vous êtes là
+        </p>
+        <Link
+          href="/verification"
+          className="group relative px-12 py-4 border border-[var(--border)] text-[var(--text)] uppercase tracking-[0.3em] text-sm transition-all duration-500 hover:border-[var(--accent)] hover:text-[var(--accent)]"
+        >
+          <span className="relative z-10">Entrer</span>
+          <span className="absolute inset-0 bg-[var(--accent)] opacity-0 group-hover:opacity-10 transition-opacity duration-500" />
+        </Link>
+      </div>
+      <footer className="absolute bottom-8 text-center w-full">
+        <p className="text-xs text-[var(--muted)] tracking-widest uppercase">
+          L'Ébénisterie des Arcanes
+        </p>
+      </footer>
     </main>
   );
 }
