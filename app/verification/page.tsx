@@ -21,7 +21,7 @@ export default function VerificationPage() {
         </p>
         <div className="flex flex-col sm:flex-row gap-6 w-full sm:w-auto">
           <Link
-            href="/catalogue"
+            href="/accueil"
             className="px-10 py-4 border border-[var(--accent)] text-[var(--accent)] uppercase tracking-[0.3em] text-sm transition-all duration-500 hover:bg-[var(--accent)] hover:text-[var(--bg)]"
           >
             J'ai 18 ans ou plus
