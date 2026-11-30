@@ -2,12 +2,12 @@ import Link from 'next/link';
 import Image from 'next/image';
 
 const gammes = [
-  { nom: 'Obsidienne', slug: 'obsidienne', desc: 'Meubles pour salles de jeux dédiées. Esthétique assumée, fonctionnelle et robuste.' },
-  { nom: 'Opale', slug: 'opale', desc: 'Meubles dissimulés et transformables pour les pièces de vie. Discrétion maximale.' },
-  { nom: 'Onyx', slug: 'onyx', desc: 'Meubles entièrement pliables qui se cachent sous le lit. Compacité et légèreté.' },
-  { nom: 'Magnétite', slug: 'magnetite', desc: 'Accessoires : liens, colliers, floggers, menottes, harnais.' },
-  { nom: 'Émeraude', slug: 'emeraude', desc: 'Assises fixes orientées sex-positif, tantrisme et bien-être. Courbes douces, matières chaleureuses.' },
-  { nom: 'Écrin', slug: 'ecrin', desc: 'Armoires, râteliers, coffres et supports d\'accompagnement des gammes.' },
+  { nom: 'Obsidienne', slug: 'obsidienne', desc: 'Le lieu dédié. Verre volcanique noir, structure assumée.' },
+  { nom: 'Opale', slug: 'opale', desc: 'Le meuble qui n\'en a pas l\'air. Reflets changeants, secret gardé.' },
+  { nom: 'Onyx', slug: 'onyx', desc: 'Le jour, rien. Le soir, tout. Rubanné, compact, silencieux.' },
+  { nom: 'Magnétite', slug: 'magnetite', desc: 'Le cuir qui suit le bois. Noir métallique, attirant.' },
+  { nom: 'Émeraude', slug: 'emeraude', desc: 'On n\'y contraint rien. On s\'y installe. Vert précieux, courbes douces.' },
+  { nom: 'Écrin', slug: 'ecrin', desc: 'Chaque gamme a sa place. Le coffret qui protège et met en valeur.' },
 ];
 
 export default function CataloguePage() {

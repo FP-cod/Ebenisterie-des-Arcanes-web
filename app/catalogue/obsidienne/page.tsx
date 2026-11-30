@@ -7,10 +7,11 @@ export default function ObsidiennePage() {
       <header className="border-b border-[var(--border)] py-8 px-6">
         <Link href="/catalogue" className="text-sm text-[var(--muted)] hover:text-[var(--accent)] transition-colors">← Catalogue</Link>
         <h1 className="font-serif text-4xl text-center mt-6 tracking-wide">Obsidienne</h1>
-        <p className="text-center text-[var(--muted)] mt-3 text-sm tracking-widest uppercase">Meubles pour salles de jeux dédiées</p>
+        <p className="text-center text-[var(--muted)] mt-3 text-sm tracking-widest uppercase">Verre volcanique. Noir, tranchant, formé par le refroidissement rapide de la lave.</p>
       </header>
       <section className="max-w-3xl mx-auto py-16 px-6">
-        <p className="text-[var(--muted)] leading-relaxed text-center">Esthétique assumée, fonctionnelle et robuste. Bancs, structures, contraintes visibles. La gamme la plus directe — celle qui ne se cache pas.</p>
+        <p className="font-serif text-2xl text-center text-[var(--text)]">Le lieu dédié.</p>
+        <p className="text-[var(--muted)] leading-relaxed text-center mt-8">Le bois assume. La structure se voit. Le geste est net. Une gamme pour ceux qui veulent un espace à eux, sans fard.</p>
         <div className="mt-16 text-center">
           <p className="text-sm text-[var(--muted)]">Contenu à venir — séries et typologies en cours de référencement.</p>
         </div>
