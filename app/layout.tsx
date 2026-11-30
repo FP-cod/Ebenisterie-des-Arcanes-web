@@ -4,6 +4,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "L'Ébénisterie des Arcanes",
   description: "Meubles à secret. Savoir-faire discret. L'art de ce qui se cache.",
+  icons: {
+    icon: "/logo.jpg",
+  },
 };
 
 export default function RootLayout({

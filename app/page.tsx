@@ -1,6 +1,11 @@
 export default function Home() {
   return (
     <main className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+      <img
+        src="/logo.jpg"
+        alt="L'Ébénisterie des Arcanes"
+        className="w-48 h-48 mb-12 object-contain"
+      />
       <p className="text-arcanes-brass tracking-[0.3em] text-xs uppercase mb-8">
         L’Ébénisterie des Arcanes
       </p>

@@ -1,0 +1,1 @@
+Placez le fichier logo.jpg (le monogramme validé) dans ce dossier public/.
